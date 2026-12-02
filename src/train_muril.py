@@ -238,7 +238,8 @@ def main():
 
         learning_rate=2e-5,
         weight_decay=0.01,
-        warmup_ratio=0.1,
+        # Transformers 5.x: float values represent a ratio
+        warmup_steps=0.1,
 
         per_device_train_batch_size=8,
         per_device_eval_batch_size=8,
