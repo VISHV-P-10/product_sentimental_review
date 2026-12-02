@@ -268,7 +268,8 @@ def main():
         # Limit the smoke test to 8 optimizer steps
         max_steps=8 if args.smoke_test else -1,
 
-        save_safetensors=True
+        # this save safetensoers in new transfoerms anymore
+        # save_safetensors=True
     )
 
 
